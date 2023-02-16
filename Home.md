@@ -7,4 +7,4 @@ Welcome to the Assistance-system wiki!
 - [User journeys](https://github.com/Tornadosky/Assistance-system/wiki/User-journeys)
 - [Use cases](https://github.com/Tornadosky/Assistance-system/wiki/Use-cases)
 - [Sample Dialogs](https://github.com/Tornadosky/Assistance-system/wiki/Sample-Dialogs)
-- [Dialog flow diagram](https://github.com/Tornadosky/Assistance-system/wiki/Dialog-flow-diagram)
+- [Dialog flow diagram](https://github.com/Tornadosky/Assistance-system/wiki/Dialog-flow)
